@@ -1,0 +1,30 @@
+import React from "react";
+import HeroCarousel from "./HeroCarousel";
+import HeroFeature from "./HeroFeature";
+
+const Hero = () => {
+  return (
+    <>
+      <section className="relative min-h-screen w-full overflow-hidden bg-[#0a0a0a] pt-44 sm:pt-48 md:pt-52 lg:pt-56">
+        {/* Cosmic Aurora background */}
+        <div
+          className="absolute inset-0 z-0"
+          style={{
+            backgroundImage: `
+              radial-gradient(ellipse at 20% 30%, rgba(56, 189, 248, 0.4) 0%, transparent 60%),
+              radial-gradient(ellipse at 80% 70%, rgba(139, 92, 246, 0.3) 0%, transparent 70%),
+              radial-gradient(ellipse at 60% 20%, rgba(236, 72, 153, 0.25) 0%, transparent 50%),
+              radial-gradient(ellipse at 40% 80%, rgba(34, 197, 94, 0.2) 0%, transparent 65%)
+            `,
+          }}
+        />
+        <div className="relative z-10">
+          <HeroCarousel />
+        </div>
+      </section>
+      <HeroFeature />
+    </>
+  );
+};
+
+export default Hero;
