@@ -15,7 +15,7 @@ const About = () => {
             Welcome to {siteConfig.brand.name}
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-gray-400">
-            Pick And Grab is your trusted everyday store for electronics, stationery, books, and garments. We focus on quality, honest pricing, and reliable service for customers across India.
+            Pick and Grab is your trusted everyday store for electronics, stationery, books, and garments. We focus on quality, honest pricing, and reliable service for customers across India.
           </p>
         </div>
       </section>
@@ -27,13 +27,13 @@ const About = () => {
         </h2>
         <div className="mt-8 max-w-3xl space-y-6 text-dark-4">
           <p>
-            Pick And Grab started with a simple idea: a one-stop shop for everyday needs—electronics, stationery, books, and fashion—at honest prices. We built our catalog and service around what Indian customers want: quality products, clear pricing, and a team that puts customers first.
+            Pick and Grab started with a simple idea: a one-stop shop for everyday needs—electronics, stationery, books, and fashion—at honest prices. We built our catalog and service around what Indian customers want: quality products, clear pricing, and a team that puts customers first.
           </p>
           <p>
             We partner with trusted suppliers to offer mobile accessories, smart gadgets, computer and home electronics, books, stationery, and apparel for the whole family. Every item is selected with Indian homes and budgets in mind, so you get real value without compromise.
           </p>
           <p>
-            Pick And Grab is built for India: reliable delivery nationwide, straightforward returns, secure payments including UPI and cards, and support when you need it. We’re here to serve you, one order at a time.
+            Pick and Grab is built for India: reliable delivery nationwide, straightforward returns, secure payments including UPI and cards, and support when you need it. We’re here to serve you, one order at a time.
           </p>
         </div>
       </section>
@@ -65,11 +65,11 @@ const About = () => {
       <section className="mx-auto max-w-[1170px] px-4 py-14 sm:px-6 sm:py-18 md:px-8 xl:px-0">
         <span className="mb-2 block h-0.5 w-12 bg-[var(--color-primary)]" />
         <h2 className="font-zodiak text-2xl font-semibold text-dark sm:text-3xl">
-          Why choose Pick And Grab?
+          Why choose Pick and Grab?
         </h2>
         <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {[
-            { title: "Quality guaranteed", text: "Every product meets Pick And Grab’s quality standards." },
+            { title: "Quality guaranteed", text: "Every product meets Pick and Grab’s quality standards." },
             { title: "Easy returns", text: "7-day return policy and simple process for your peace of mind." },
             { title: "Delivery across India", text: "We ship nationwide. Free delivery on orders above ₹499." },
             { title: "Secure payments", text: "Pay safely with UPI, cards, and more. Your data is protected." },
@@ -91,7 +91,7 @@ const About = () => {
             Get in touch
           </h2>
           <p className="mt-3 max-w-xl text-dark-4">
-            We’d love to hear from you. The Pick And Grab team is here to help—reach out anytime.
+            We’d love to hear from you. The Pick and Grab team is here to help—reach out anytime.
           </p>
           <div className="mt-10 grid gap-8 sm:grid-cols-3">
             <div>

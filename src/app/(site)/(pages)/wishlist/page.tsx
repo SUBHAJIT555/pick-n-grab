@@ -3,8 +3,8 @@ import { Wishlist } from "@/components/Wishlist";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Wishlist | Pick And Grab | pick-n-grab.com",
-  description: "Your wishlist at Pick And Grab. Save items and shop later at pick-n-grab.com",
+  title: "Wishlist | Pick and Grab | pick-n-grab.com",
+  description: "Your wishlist at Pick and Grab. Save items and shop later at pick-n-grab.com",
 };
 
 const WishlistPage = () => {

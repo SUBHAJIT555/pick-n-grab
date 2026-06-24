@@ -145,10 +145,12 @@ const Header = () => {
           <div className="xl:w-auto flex-col sm:flex-row w-full flex sm:justify-between sm:items-center gap-5 sm:gap-10">
             <Link className="flex-shrink-0" href="/">
               <Image
-                src="/images/logo/logo.svg"
+                src="/images/logo/logo-horizontal.png"
                 alt="Logo"
-                width={219}
-                height={36}
+                width={390}
+                height={67}
+                className="h-auto w-[170px] sm:w-[200px] md:w-[220px]"
+                priority
               />
             </Link>
 

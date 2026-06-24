@@ -21,7 +21,7 @@ const HeroCarousel = () => {
           {/* Text: left half, padded */}
           <div className="flex flex-col justify-center px-5 py-12 sm:px-8 sm:py-16 lg:pl-16 xl:pl-24 lg:pr-12">
             <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-[var(--color-primary-light-3)]">
-              Pick And Grab
+              Pick and Grab
             </p>
             <h1 className="font-zodiak mb-4 text-3xl font-semibold leading-tight text-white sm:text-4xl md:text-5xl lg:text-[3.25rem] xl:text-6xl">
               Electronics, stationery, books & garments.

@@ -13,18 +13,19 @@ const Footer = () => {
         <div className="flex flex-wrap xl:flex-nowrap gap-10 xl:gap-19 xl:justify-between pt-14 sm:pt-17.5 xl:pt-22.5 pb-10 xl:pb-15">
           <div className="max-w-[330px] w-full">
             <div className="mb-7.5">
-              <Image
-                src="/images/logo/logo.svg"
-                alt="Logo"
-                width={219}
-                height={36}
-                className="mb-4"
-              />
-
+              <div className="mb-4 inline-flex bg-white px-3 py-2">
+                <Image
+                  src="/images/logo/logo-horizontal.png"
+                  alt="Logo"
+                  width={390}
+                  height={67}
+                  className="h-auto w-[190px] sm:w-[220px]"
+                />
+              </div>
             </div>
 
             <p className="mb-7.5 text-slate-400 leading-relaxed">
-              Pick And Grab is your curated space for everyday essentials—electronics, books, stationery, and garments. Thoughtful selection, honest prices, and reliable delivery. pick-n-grab.com
+              Pick and Grab is your curated space for everyday essentials—electronics, books, stationery, and garments. Thoughtful selection, honest prices, and reliable delivery. pick-n-grab.com
             </p>
 
             {/* <!-- Social Links start --> */}

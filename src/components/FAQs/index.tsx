@@ -12,8 +12,8 @@ const FAQs = () => {
 
   const faqs = [
     {
-      question: "What does Pick And Grab sell?",
-      answer: "Pick And Grab is an Indian online store selling electronics (mobile accessories, smart gadgets, computer accessories, home electronics), books, stationery, and garments for men, women, and kids. We focus on quality and honest pricing."
+      question: "What does Pick and Grab sell?",
+      answer: "Pick and Grab is an Indian online store selling electronics (mobile accessories, smart gadgets, computer accessories, home electronics), books, stationery, and garments for men, women, and kids. We focus on quality and honest pricing."
     },
     {
       question: "Do you deliver across India?",
@@ -40,11 +40,11 @@ const FAQs = () => {
       answer: "If you receive a damaged or incorrect product, contact us within 48 hours with your order number and photos. We will arrange a replacement or refund as per our policy."
     },
     {
-      question: "Does Pick And Grab offer good value?",
-      answer: "Yes. Pick And Grab focuses on value for Indian customers. We offer quality electronics, books, stationery, and garments at honest, competitive prices."
+      question: "Does Pick and Grab offer good value?",
+      answer: "Yes. Pick and Grab focuses on value for Indian customers. We offer quality electronics, books, stationery, and garments at honest, competitive prices."
     },
     {
-      question: "How do I contact Pick And Grab?",
+      question: "How do I contact Pick and Grab?",
       answer: `Reach us by email at ${siteConfig.brand.email.general || siteConfig.brand.email.support}, phone at ${siteConfig.brand.phone}, or the contact form on our website. We're here to help during ${siteConfig.brand.businessHours}.`
     },
     {
@@ -52,12 +52,12 @@ const FAQs = () => {
       answer: "We run regular promotions and seasonal sales. Check the homepage and product pages for current offers. You can also subscribe to our newsletter for updates on deals and new arrivals."
     },
     {
-      question: "Is my data safe with Pick And Grab?",
+      question: "Is my data safe with Pick and Grab?",
       answer: "We take privacy seriously. Your personal and payment information is protected. For full details on how we collect, use, and protect your data, see our Privacy Policy and Cookie Policy."
     },
     {
-      question: "Where is Pick And Grab based?",
-      answer: `Pick And Grab is an Indian brand. Our registered address is ${siteConfig.brand.address.full}. For business hours and contact details, visit our Contact page.`
+      question: "Where is Pick and Grab based?",
+      answer: `Pick and Grab is an Indian brand. Our registered address is ${siteConfig.brand.address.full}. For business hours and contact details, visit our Contact page.`
     }
   ];
 

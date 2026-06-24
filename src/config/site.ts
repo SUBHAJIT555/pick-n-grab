@@ -1,10 +1,10 @@
 export const siteConfig = {
   brand: {
-    name: "Pick And Grab",
+    name: "Pick and Grab",
     email: {
-      support: "support@pick-n-grab.com",
-      privacy: "privacy@pick-n-grab.com",
-      legal: "legal@pick-n-grab.com",
+      support: "info@pick-n-grab.com",
+      privacy: "info@pick-n-grab.com",
+      legal: "info@pick-n-grab.com",
       general: "info@pick-n-grab.com",
     },
     phone: "+91 9876543210",

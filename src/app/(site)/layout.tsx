@@ -37,6 +37,10 @@ export default function RootLayout({
 
   return (
     <html lang="en" suppressHydrationWarning={true} className={dmSans.variable}>
+      <head>
+        <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
+        <link rel="icon" type="image/png" href="/favicon.png?v=2" />
+      </head>
       <body className="min-h-screen bg-gray-1 font-sans text-[var(--color-body)]">
         {loading ? (
           <PreLoader />
